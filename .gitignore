@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+env/
+venv/
+data/faiss.index
+eval_report.json
